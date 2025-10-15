@@ -1,0 +1,130 @@
+/* Definições de Cores da Marca */
+:root {
+    --cor-principal: #3A3A3A; /* Grafite/Preto */
+    --cor-destaque: #A08040; /* Ouro Velho/Bege */
+    --cor-fundo-claro: #f8f9fa; /* Fundo claro (padrão Bootstrap) */
+}
+
+body {
+    background-color: var(--cor-fundo-claro);
+}
+
+/* NAVBAR (Cabeçalho) Personalizado */
+.valentes-navbar {
+    background-color: var(--cor-principal);
+    border-bottom: 3px solid var(--cor-destaque);
+}
+
+.valentes-logo {
+    color: var(--cor-destaque) !important;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.valentes-navbar .nav-link {
+    color: white !important;
+    font-weight: 500;
+}
+
+.valentes-navbar .nav-link:hover {
+    color: var(--cor-destaque) !important;
+}
+
+/* --- CARROSSEL (AJUSTE DE TAMANHO FEITO AQUI) --- */
+.valentes-carousel-wrapper {
+    margin-bottom: 3rem; 
+}
+
+.valentes-carousel-img {
+    /* ALTURA AUMENTADA PARA DESKTOP */
+    height: 650px; /* Era 500px, agora 650px */
+    object-fit: cover; 
+    filter: brightness(60%); 
+}
+
+/* Fundo da legenda do carrossel para melhorar a legibilidade */
+.valentes-caption-bg {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 20px;
+    border-radius: 8px;
+    color: white; 
+}
+
+
+/* Botão de Destaque */
+.valentes-btn-destaque {
+    background-color: var(--cor-principal);
+    border-color: var(--cor-principal);
+    color: white;
+}
+
+.valentes-btn-destaque:hover {
+    background-color: #555;
+    border-color: #555;
+    color: white;
+}
+
+/* Títulos Personalizados */
+.valentes-titulo {
+    color: var(--cor-principal);
+    font-weight: 700;
+}
+
+/* Botão dos Cards de Produto */
+.valentes-btn-comprar {
+    background-color: var(--cor-principal);
+    border-color: var(--cor-principal);
+    color: white;
+    width: 100%;
+}
+
+.valentes-btn-comprar:hover {
+    background-color: var(--cor-destaque);
+    border-color: var(--cor-destaque);
+    color: var(--cor-principal);
+}
+
+/* Rodapé Personalizado */
+.valentes-footer {
+    background-color: var(--cor-principal);
+    color: white;
+}
+
+.valentes-footer a {
+    color: var(--cor-destaque) !important;
+}
+
+.valentes-footer a:hover {
+    color: white !important;
+}
+
+/* Imagens dos Cards de Produto */
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+/* RESPONSIVIDADE PARA CELULARES (AJUSTE DE TAMANHO FEITO AQUI) */
+@media (max-width: 768px) {
+    .valentes-carousel-img {
+        /* ALTURA AUMENTADA PARA MOBILE */
+        height: 350px; /* Era 300px, agora 350px */
+    }
+    
+    .valentes-caption-bg h2 {
+        font-size: 1.5rem; 
+    }
+    .valentes-caption-bg p {
+        font-size: 0.9rem;
+    }
+    .valentes-caption-bg .valentes-btn-destaque {
+        font-size: 0.8rem;
+        padding: 5px 15px;
+    }
+    
+    /* Reposiciona a legenda para melhor visualização em móveis */
+    .carousel-caption {
+        bottom: 0;
+        top: auto;
+    }
+} 
